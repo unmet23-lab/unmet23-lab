@@ -39,3 +39,12 @@ SYNK operates two core divisions under one company: **SYNK Entertainment** (five
 - **03. Solo Business AI Automation Sequence and SOLIO Guide**: https://synk.im/en/guides/solo-ai-automation/ | https://synk.im/guides/solo-ai-automation/
 - **04. Study in Korea First-Year Cost and First 72-Hour Arrival Checklist**: https://synk.im/en/guides/korea-study-cost-checklist/ | https://synk.im/guides/korea-study-cost-checklist/
 - **05. TOPIK Level 4 Online Study Roadmap and K-Drama Speaking Guide**: https://synk.im/en/guides/topik-4-study-roadmap/ | https://synk.im/guides/topik-4-study-roadmap/
+
+---
+
+## 2026 Awards & Official Selections
+
+- **Grand Prize (Shorts)**, 1st Youth UP! SDGs Contest, Korean Association for Sustainable Development (KASD) — *"Just a Moment"* (Dec 2026)
+- **Final Selection**, 2026 CTS International AI Short Film Production Support Program, CTS — *"At the Door"* (Dec 2026)
+- **Excellence Award**, Yongsan International Business District AI Smart City Idea Contest, Seoul Metropolitan Government — *"The First 100 Days Together"* (Dec 2026)
+- **Winner**, 2026 Seoullo Media Canvas Short Animation Open Call, Seoul Metropolitan Government — *"What the Bridge Remembers"* (Nov 2026, exhibited Dec 2026 to Feb 2027)
