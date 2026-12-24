@@ -1,50 +1,54 @@
 # SYNK
 
-**When it's fun, it sinks in fastest. Knowledge to experience, then skill.**
+**When it's fun, it sinks in fastest.**
 
-SYNK operates two core divisions under one company: **SYNK Entertainment** (five departments across virtual artists, multilingual contents, Korean and AI academy, study-abroad settlement, and commercial advertising) and **SYNK SHIFT** (practical AI software and personalization engines for solo founders and teams).
+SYNK creates virtual artists, brand films, the SOLIO desktop AI app, and Korean study apps SYNK LEVEL and SYNK HANGUL 365. Pre-registration is open for AI Instructor Cohort 1 (AI instructor training).
 
-- Official Website: https://synk.im/ (Korean) | https://synk.im/en/ (English) | https://synk.im/ub/?lang=mn (Mongolian)
-- Machine-Readable Guide (`llms.txt`): https://synk.im/llms.txt
-- Free 60-Second Action Diagnosis (no sign-in): https://synk.im/en/diagnosis/ | https://synk.im/diagnosis/
-- Official Contact: hello@synk.im
-
----
-
-## 1. SYNK SHIFT (AI Work Tools and Personalization Engine)
-
-- **SOLIO Desktop AI Office App** (https://synk.im/en/shift/ | https://synk.im/shift/solio/): Free member preview for Windows 64-bit and macOS 13 or later (official launch February 2027). Organizes daily priorities, drafts customer quote and review replies against a locked store fact sheet, scores business plans item by item, tracks multiple AI subscriptions, and keeps API keys encrypted locally on the user's PC without uploading them to SYNK servers.
-- **Shortform Studio** (https://synk.im/shift/shortform/): Turns store photos, client-owned store mascots, and one line of copy into 15-second vertical promotional videos with platform AI disclosure guidance.
-- **SYNK Motif & Atlas** (https://synk.im/shift/motif/ | https://synk.im/en/founder/): Personalization engine carrying business context across everyday AI tools and adaptive 3-day spaced memory scheduling for Korean language learners.
+- Website: https://synk.im/en/ (English) | https://synk.im/ (Korean) | https://synk.im/reserve/?lang=mn (Mongolian)
+- Machine-readable guide (`llms.txt`): https://synk.im/llms.txt
+- Free 60-second service fit check (no sign-in; matches your goal to training, SOLIO, or PULSE): https://synk.im/en/diagnosis/ (English) | https://synk.im/diagnosis/ (Korean)
+- Contact: hello@synk.im
 
 ---
 
-## 2. SYNK Entertainment (Five Departments)
+## SYNK SHIFT
 
-- **PULSE Advertising Studio & Virtual Artists** (https://synk.im/en/studio/ | https://synk.im/en/pulse/casting/): Actor-directed commercial video studio led by founder Yuho Yang. Roster includes two virtual idol groups (RIVET and NOCTIN, 8 members), three exclusive solo models (Yunseul, Noah, Siwoo), five original characters (Mongle, Solio, Noya, Yuzu, Bito), and bespoke brand models delivered with trained LoRA files and 10 commercial perks.
-  - Transparent Fixed Starting Prices: 5 product ad photos from KRW 99,000 | 15s vertical ad from KRW 290,000 | 30s ad with edits from KRW 590,000 | 60s brand film or 3-part series from KRW 1,490,000 | corporate film from KRW 2,500,000.
-  - Original product and logo files are placed directly without redrawing, with cut-by-cut still image approval before video production.
-- **SYNK Academy: Corporate AI Training & TOPIK Level 4 Korean Program** (https://synk.im/en/ai/ | https://synk.im/en/korean/):
-  - Corporate & Institutional AI Training (launching Feb 2027, custom quotes): Four formats from 90-minute talks to 4-week cohorts across seven core courses for non-developers, paired with SYNK Book No.01 *Practical AI & Vibe Coding Manual* (https://synk.im/ai/book/en/) and a free 3-minute web task trial (https://synk.im/shift/ai-one-task/).
-  - Korean Language & TOPIK Level 4: Interactive K-drama scene speaking, one-fix native-language feedback (Korean, English, Mongolian), 3-day spaced review, and TOPIK II listening, reading, and writing feedback in SYNK WORLD (https://synk.im/world/?lang=en), plus free daily three-idiom voice shadowing (https://synk.im/korean/idioms/). Regular TOPIK Level 4 program and alerts 90 days before 2-year score expiry launch Feb 2027.
-- **SYNK Life / PATH (Study & Settle in Korea)** (https://synk.im/en/study-abroad/ | https://synk.im/path/vr/?lang=en): Free 60-second study eligibility and first-year budget check (https://synk.im/study-abroad/check/), PATH first-72-hour arrival checklist app (https://synk.im/path/app/?lang=en), and 7 live-action Korean workplace VR scenes in six languages. SYNK never collects passport or alien registration numbers and does not guarantee admission, visas, or employment.
+SYNK SHIFT runs three departments: PRODUCTS builds the SOLIO desktop AI app; LABS conducts SYNK Motif personalization research; and ACADEMY offers AI training (AI Instructor Cohort 1 pre-registration open; corporate programs starting in February 2027) and an 84-page e-book.
 
----
-
-## Practical Guides (English & Korean)
-
-- **Practical Guides Hub**: https://synk.im/en/guides/ | https://synk.im/guides/
-- **01. AI Model Video Ad Pricing and Production Workflow**: https://synk.im/en/guides/ai-video-ad-cost/ | https://synk.im/guides/ai-video-ad-cost/
-- **02. Corporate and Institutional AI Training Curriculum Guide**: https://synk.im/en/guides/company-ai-training/ | https://synk.im/guides/company-ai-training/
-- **03. Solo Business AI Automation Sequence and SOLIO Guide**: https://synk.im/en/guides/solo-ai-automation/ | https://synk.im/guides/solo-ai-automation/
-- **04. Study in Korea First-Year Cost and First 72-Hour Arrival Checklist**: https://synk.im/en/guides/korea-study-cost-checklist/ | https://synk.im/guides/korea-study-cost-checklist/
-- **05. TOPIK Level 4 Online Study Roadmap and K-Drama Speaking Guide**: https://synk.im/en/guides/topik-4-study-roadmap/ | https://synk.im/guides/topik-4-study-roadmap/
+- **SOLIO** (https://synk.im/en/shift/ | https://synk.im/shift/solio/): the AI work app for people who work alone. The preview is free for members on Windows 64-bit and macOS 13 or later, and its screens are in Korean. The official launch is planned for February 2027.
+- **SYNK Motif** (https://synk.im/shift/motif/, Korean): LABS personalization research on AI that remembers work preferences, tailors drafts, and reduces repetitive work.
+- **Training** (https://synk.im/en/ai/): onsite sessions for companies, public agencies, and solo owners to finish a working report, automation, or web tool in class.
+- **Practical AI & Vibe Coding Manual** (https://synk.im/ai/book/en/): 84 pages, from $29.
 
 ---
 
-## 2026 Awards & Official Selections
+## SYNK Entertainment
+
+STUDIOS creates RIVET, NOCTIN, and Mongle; PULSE directs brand films and AI ad models; LIFE supports Korean learning, study, work, and settlement in Korea.
+
+- **STUDIOS** (https://synk.im/en/entertainment/artist/ | https://synk.im/en/entertainment/contents/): two four-member virtual idol groups (RIVET and NOCTIN), two exclusive solo models (Noah and Siwoo), and six original characters (Mongle, Solio, Noya, Yuzu, Bito, and Moru).
+- **PULSE** (https://synk.im/en/studio/ | https://synk.im/en/pulse/casting/): storyboarding, AI model direction, and editing for corporate films, vertical ads, and product stills. New project requests open on Monday, January 4, 2027.
+  - Starting rates: 5 product ad photos KRW 99,000 | 15s vertical ad KRW 290,000 | 30s ad plus edited versions KRW 590,000 | 60s brand film or 3-part series KRW 1,290,000 | corporate film KRW 2,500,000.
+  - Your product photos and logo files are used intact, and you approve cast and scene stills before video production.
+- **LIFE, Korean study** (https://synk.im/en/korean/): speak Korean aloud in drama scenes, fix one awkward expression at a time with feedback in your own language, and revisit it three days later. Free daily idioms: https://synk.im/korean/idioms/
+- **LIFE, study in Korea** (https://synk.im/en/study-abroad/): first-year cost and eligibility check (https://synk.im/study-abroad/check/, Korean), admission interview practice, seven workplace practice scenes, and the SYNK PATH arrival app (https://synk.im/path/app/). SYNK has no partner universities yet, never asks for passport or residence card numbers, and does not guarantee admission, visas, or employment.
+
+---
+
+## Practical guides
+
+- All guides: https://synk.im/en/guides/ | https://synk.im/guides/ (Korean)
+- AI model video ad pricing and production workflow: https://synk.im/en/guides/ai-video-ad-cost/
+- Corporate and institutional AI training curriculum: https://synk.im/en/guides/company-ai-training/
+- Solo business AI automation sequence and SOLIO: https://synk.im/en/guides/solo-ai-automation/
+- Study in Korea first-year cost and first 72-hour arrival checklist: https://synk.im/en/guides/korea-study-cost-checklist/
+- TOPIK Level 4 online study roadmap and K-drama speaking: https://synk.im/en/guides/topik-4-study-roadmap/
+
+---
+
+## 2026 awards and official selections
 
 - **Grand Prize (Shorts)**, 1st Youth UP! SDGs Contest, Korean Association for Sustainable Development (KASD), *"Just a Moment"* (Dec 2026)
-- **Final Selection**, 2026 CTS International AI Short Film Production Support Program, CTS, *"At the Door"* (Dec 2026)
 - **Excellence Award**, Yongsan International Business District AI Smart City Idea Contest, Seoul Metropolitan Government, *"The First 100 Days Together"* (Dec 2026)
 - **Winner**, 2026 Seoullo Media Canvas Short Animation Open Call, Seoul Metropolitan Government, *"What the Bridge Remembers"* (Nov 2026, exhibited Dec 2026 to Feb 2027)
+- **Final Selection**, 2026 CTS International AI Short Film Production Support Program, CTS, *"At the Door"* (Dec 2026, in production for a 2027 release)
